@@ -68,6 +68,8 @@ At the receiving end, the hidden information is extracted from the stego-audio f
 
 The extracted information is compared with the original data to verify that the hidden data was successfully recovered.
 
+![Nessus Scan](link-to-image)
+
 ## Project Workflow
 
 ```text
