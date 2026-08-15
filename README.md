@@ -68,7 +68,7 @@ At the receiving end, the hidden information is extracted from the stego-audio f
 
 The extracted information is compared with the original data to verify that the hidden data was successfully recovered.
 
-![Project PDF File](https://github.com/KailasNath2003/Military-Data-Transfer-Using-Voice-Steganography/blob/main/MILITARY%20PROJECT%20KAILAS%20NATH.pdf)
+![PROJECT REPORT](https://github.com/KailasNath2003/Military-Data-Transfer-Using-Voice-Steganography/blob/main/MILITARY%20PROJECT%20KAILAS%20NATH.pdf)
 
 ## Project Workflow
 
